@@ -123,11 +123,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [OpenAI 논문 9편, 하루 만에 쏟아진 난제 해결 주장 &amp;middot; AI가 뒤집어놓은 수학계 ④](https://dongseodong.tistory.com/87)
 - [오늘의 AI 트렌드 &lpar;2026.11.28&rpar; - 에이전트에게 도구를 쥐여 주는 레포들: safe-anything, fast-anything, agent-sim](https://dongseodong.tistory.com/86)
 - [로드밸런서 종류 정리 - OSI 7계층으로 이해하는 L2&amp;middot;L3&amp;middot;L4&amp;middot;L7 로드밸런서와 부하 분산 알고리즘](https://dongseodong.tistory.com/85)
 - [OSI 7계층 완벽 정리 - 택배 비유로 이해하는 계층별 역할, 프로토콜, 장비, 캡슐화](https://dongseodong.tistory.com/84)
-- [AI가 뒤집어놓은 수학계 ③ VP &amp;ne; VNP, 47년 난제를 4시간 차이로 풀었다고 발표한 Claude와 OpenAI](https://dongseodong.tistory.com/83)
-- [AI가 뒤집어놓은 수학계 ② 양자 알고리즘, AI가 설계하고 증명까지 한 양자 회로](https://dongseodong.tistory.com/82)
+- [VP &amp;ne; VNP, 47년 난제를 4시간 차이로 풀었다고 발표한 Claude와 OpenAI &amp;middot; AI가 뒤집어놓은 수학계 ③](https://dongseodong.tistory.com/83)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
