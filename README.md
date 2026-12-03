@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [오늘의 CS/개발 이슈 &lpar;2026.12.01&rpar; - 구글 플레이 trader 선언 2027년 2월 1일 마감, 개인 계정이면 주소와 전화번호가 공개됩니다](https://dongseodong.tistory.com/94)
-- [사물함, 동전, 컴파일러로 이해하는 양자 알고리즘과 AI 수학 증명](https://dongseodong.tistory.com/93)
-- [오늘의 AI 이슈 &lpar;2026.12.01&rpar; - 챗GPT 맞춤형 GPT 12월 11일 종료, 플러그인 이전과 프로젝트로 옮기는 방법 총정리](https://dongseodong.tistory.com/92)
-- [구글 AI 논문 6편, 소인수분해 난제와 RSA의 운명 &amp;middot; AI가 뒤집어놓은 수학계 ⑤](https://dongseodong.tistory.com/91)
-- [오늘의 AI 이슈 &lpar;2026.11.30&rpar; - 허깅페이스 악성 GGUF 모델 5건, 모델 파일에 숨은 실행 파일과 chat_template 공격](https://dongseodong.tistory.com/90)
+- [Prometheus와 Grafana로 서버 모니터링 대시보드 만들기 - Docker Compose 실습과 PromQL 기초, 부하 테스트 함께 보기](https://dongseodong.tistory.com/103)
+- [부하 테스트 입문 - TPS&amp;middot;응답 시간&amp;middot;백분위수 개념부터 JMeter 실습으로 병목 찾는 법까지](https://dongseodong.tistory.com/102)
+- [스프링부트 긴급 보안 패치 &lpar;2026.11.19&rpar; - CVSS 9.1 두 건, Actuator 보안 꺼짐과 경로 끝 슬래시 우회](https://dongseodong.tistory.com/101)
+- [오늘의 AI 트렌드 &lpar;2026.12.02&rpar; - 에이전트 작업판이 깃 저장소로 들어온 clara, 나흘 만에 네 배가 된 개인정보 삭제 스크립트](https://dongseodong.tistory.com/100)
+- [AI에게 숫자를 맡기지 않는 기업 분석 &lpar;OpenDART, 공공데이터 API&rpar;](https://dongseodong.tistory.com/99)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
