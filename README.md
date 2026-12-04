@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 AI 이슈 &lpar;2026.12.03&rpar; - 논문 코드를 지우고 저자를 이겨야 통과, 버클리 FrontierCS 2 벤치마크 결과](https://dongseodong.tistory.com/104)
 - [Prometheus와 Grafana로 서버 모니터링 대시보드 만들기 - Docker Compose 실습과 PromQL 기초, 부하 테스트 함께 보기](https://dongseodong.tistory.com/103)
 - [부하 테스트 입문 - TPS&amp;middot;응답 시간&amp;middot;백분위수 개념부터 JMeter 실습으로 병목 찾는 법까지](https://dongseodong.tistory.com/102)
 - [스프링부트 긴급 보안 패치 &lpar;2026.11.19&rpar; - CVSS 9.1 두 건, Actuator 보안 꺼짐과 경로 끝 슬래시 우회](https://dongseodong.tistory.com/101)
 - [오늘의 AI 트렌드 &lpar;2026.12.02&rpar; - 에이전트 작업판이 깃 저장소로 들어온 clara, 나흘 만에 네 배가 된 개인정보 삭제 스크립트](https://dongseodong.tistory.com/100)
-- [AI에게 숫자를 맡기지 않는 기업 분석 &lpar;OpenDART, 공공데이터 API&rpar;](https://dongseodong.tistory.com/99)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
