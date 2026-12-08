@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 CS/개발 이슈 &lpar;2026.12.08&rpar; - Brotli 디코더 취약점 CVE-2026-111497과 12월 9일 Node.js 보안 릴리스, 코틀린 2.5.0](https://dongseodong.tistory.com/109)
 - [오늘의 AI 이슈 &lpar;2026.12.07&rpar; - 게임메이커가 고도의 AI 기여 규칙을 채택, 15줄 기준과 UI 슬롭 체크리스트](https://dongseodong.tistory.com/108)
 - [전자정부 표준프레임워크 5.1 업그레이드 가이드 &lpar;2026.11.30&rpar; - 4.3에서 5.1.0 전환 방법과 유의사항, 3.x 지원 종료](https://dongseodong.tistory.com/107)
 - [오늘의 AI 트렌드 &lpar;2026.12.05&rpar; - 사흘 만에 별 8천 개, MCP 서버를 기본으로 달고 나오는 저장소들](https://dongseodong.tistory.com/106)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.04&rpar; - 장고 보안 릴리스 7건과 OpenSSL 4.1.1, 12월 첫 주 패치 정리](https://dongseodong.tistory.com/105)
-- [오늘의 AI 이슈 &lpar;2026.12.03&rpar; - 논문 코드를 지우고 저자를 이겨야 통과, 버클리 FrontierCS 2 벤치마크 결과](https://dongseodong.tistory.com/104)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
