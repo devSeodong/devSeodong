@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [LLM은 어떻게 답할까 &amp;middot; 토큰, 임베딩, 어텐션 &lpar;LLM 뚜껑 열기 1편&rpar;](https://dongseodong.tistory.com/112)
+- [오늘의 AI 트렌드 &lpar;2026.12.09&rpar; - 코드를 AI에게 어디까지 맡기나, rust-anything&amp;middot;fast-anything&amp;middot;FreeHand&amp;middot;sculta](https://dongseodong.tistory.com/111)
+- [AI의 생각과 말이 엇갈린 3년 - 생각의 사슬&lpar;CoT&rpar; 논문 2023~2026](https://dongseodong.tistory.com/110)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.08&rpar; - Brotli 디코더 취약점 CVE-2026-111497과 12월 9일 Node.js 보안 릴리스, 코틀린 2.5.0](https://dongseodong.tistory.com/109)
 - [오늘의 AI 이슈 &lpar;2026.12.07&rpar; - 게임메이커가 고도의 AI 기여 규칙을 채택, 15줄 기준과 UI 슬롭 체크리스트](https://dongseodong.tistory.com/108)
-- [전자정부 표준프레임워크 5.1 업그레이드 가이드 &lpar;2026.11.30&rpar; - 4.3에서 5.1.0 전환 방법과 유의사항, 3.x 지원 종료](https://dongseodong.tistory.com/107)
-- [오늘의 AI 트렌드 &lpar;2026.12.05&rpar; - 사흘 만에 별 8천 개, MCP 서버를 기본으로 달고 나오는 저장소들](https://dongseodong.tistory.com/106)
-- [오늘의 CS/개발 이슈 &lpar;2026.12.04&rpar; - 장고 보안 릴리스 7건과 OpenSSL 4.1.1, 12월 첫 주 패치 정리](https://dongseodong.tistory.com/105)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
