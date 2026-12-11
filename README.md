@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI에게 일 잘 시키는 프롬프트 쓰는 법 &lpar;프롬프트 엔지니어링&rpar;](https://dongseodong.tistory.com/120)
+- [영지식 증명이란? 비밀을 숨긴 채 증명하는 원리 &lpar;Schnorr 예제&rpar;](https://dongseodong.tistory.com/119)
+- [같은 AI인데 왜 답변이 다를까 &amp;middot; 프롬프트, 문맥, 확률 &lpar;LLM 뚜껑 열기 4편&rpar;](https://dongseodong.tistory.com/118)
+- [AI 속 감정 벡터 171개 - Anthropic 기능적 감정 논문 정리 &lpar;2026&rpar;](https://dongseodong.tistory.com/115)
 - [오늘의 AI 이슈 &lpar;2026.12.10&rpar; - NSA의 AI 암호 연구 중단 요청, 앤트로픽 사용 정책 개정, SAFE AI 법안 초안](https://dongseodong.tistory.com/117)
-- [AI는 빨간색을 느낄 수 있을까 &amp;middot; 감정, 퀄리아, 의식 &lpar;LLM 뚜껑 열기 3편&rpar;](https://dongseodong.tistory.com/114)
-- [AI는 어떻게 배울까 &amp;middot; 손실, 역전파, 회로 추적 &lpar;LLM 뚜껑 열기 2편&rpar;](https://dongseodong.tistory.com/113)
-- [LLM은 어떻게 답할까 &amp;middot; 토큰, 임베딩, 어텐션 &lpar;LLM 뚜껑 열기 1편&rpar;](https://dongseodong.tistory.com/112)
-- [오늘의 AI 트렌드 &lpar;2026.12.09&rpar; - 코드를 AI에게 어디까지 맡기나, rust-anything&amp;middot;fast-anything&amp;middot;FreeHand&amp;middot;sculta](https://dongseodong.tistory.com/111)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
