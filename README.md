@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 AI 트렌드 &lpar;2026.12.12&rpar; - 0.94M 체스 모델부터 8GB 아이폰 35B까지, 추론을 어디서 돌릴지의 분기](https://dongseodong.tistory.com/127)
 - [AI 입문 | Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124)
 - [AI 입문 | LLM 뚜껑 열기 ⑤ - 왜 모르는 것도 아는 척할까?](https://dongseodong.tistory.com/122)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.11&rpar; - 12월 9일 Node.js 보안 릴리스 17건과 불완전 수정 4건](https://dongseodong.tistory.com/126)
 - [AI에게 일 잘 시키는 프롬프트 쓰는 법 &lpar;프롬프트 엔지니어링&rpar;](https://dongseodong.tistory.com/120)
-- [영지식 증명이란? 비밀을 숨긴 채 증명하는 원리 &lpar;Schnorr 예제&rpar;](https://dongseodong.tistory.com/119)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
