@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 입문 | Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124)
+- [AI 입문 | LLM 뚜껑 열기 ⑤ - 왜 모르는 것도 아는 척할까?](https://dongseodong.tistory.com/122)
+- [오늘의 CS/개발 이슈 &lpar;2026.12.11&rpar; - 12월 9일 Node.js 보안 릴리스 17건과 불완전 수정 4건](https://dongseodong.tistory.com/126)
 - [AI에게 일 잘 시키는 프롬프트 쓰는 법 &lpar;프롬프트 엔지니어링&rpar;](https://dongseodong.tistory.com/120)
 - [영지식 증명이란? 비밀을 숨긴 채 증명하는 원리 &lpar;Schnorr 예제&rpar;](https://dongseodong.tistory.com/119)
-- [같은 AI인데 왜 답변이 다를까 &amp;middot; 프롬프트, 문맥, 확률 &lpar;LLM 뚜껑 열기 4편&rpar;](https://dongseodong.tistory.com/118)
-- [AI 속 감정 벡터 171개 - Anthropic 기능적 감정 논문 정리 &lpar;2026&rpar;](https://dongseodong.tistory.com/115)
-- [오늘의 AI 이슈 &lpar;2026.12.10&rpar; - NSA의 AI 암호 연구 중단 요청, 앤트로픽 사용 정책 개정, SAFE AI 법안 초안](https://dongseodong.tistory.com/117)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
