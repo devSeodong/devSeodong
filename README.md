@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 입문 | Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129)
+- [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계 &lpar;2026&rpar;](https://dongseodong.tistory.com/128)
 - [괴델의 불완전성 정리 - 참인데 증명할 수 없는 명제와 AI의 한계](https://dongseodong.tistory.com/125)
 - [zkML이란? AI가 계산을 제대로 했는지 영지식 증명으로 검증하기](https://dongseodong.tistory.com/121)
 - [양자내성암호&lpar;PQC&rpar;란? 격자 암호 원리와 NIST 전환 일정 &lpar;ML-KEM, LWE&rpar;](https://dongseodong.tistory.com/123)
-- [오늘의 AI 트렌드 &lpar;2026.12.12&rpar; - 0.94M 체스 모델부터 8GB 아이폰 35B까지, 추론을 어디서 돌릴지의 분기](https://dongseodong.tistory.com/127)
-- [AI 입문 | Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
