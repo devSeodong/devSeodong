@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 입문 | Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133)
+- [AI 심화 | AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132)
+- [AI 입문 | LLM 뚜껑 열기 ⑥ - 왜 어제 한 말을 기억 못할까?](https://dongseodong.tistory.com/131)
+- [오늘의 AI 이슈 &lpar;2026.12.14&rpar; - AI 에이전트가 공개 펌웨어에서 찾아낸 HDCP 2.x 키 12개, 그리고 검색 스머글링](https://dongseodong.tistory.com/130)
 - [AI 입문 | Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129)
-- [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계 &lpar;2026&rpar;](https://dongseodong.tistory.com/128)
-- [괴델의 불완전성 정리 - 참인데 증명할 수 없는 명제와 AI의 한계](https://dongseodong.tistory.com/125)
-- [zkML이란? AI가 계산을 제대로 했는지 영지식 증명으로 검증하기](https://dongseodong.tistory.com/121)
-- [양자내성암호&lpar;PQC&rpar;란? 격자 암호 원리와 NIST 전환 일정 &lpar;ML-KEM, LWE&rpar;](https://dongseodong.tistory.com/123)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
