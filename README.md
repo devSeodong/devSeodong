@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [AI 입문 | Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133)
-- [AI 심화 | AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132)
-- [AI 입문 | LLM 뚜껑 열기 ⑥ - 왜 어제 한 말을 기억 못할까?](https://dongseodong.tistory.com/131)
-- [오늘의 AI 이슈 &lpar;2026.12.14&rpar; - AI 에이전트가 공개 펌웨어에서 찾아낸 HDCP 2.x 키 12개, 그리고 검색 스머글링](https://dongseodong.tistory.com/130)
-- [AI 입문 | Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129)
+- [[CS 뚜껑 열기 01-9] CPU는 어떻게 반복문을 실행할까?](https://dongseodong.tistory.com/143)
+- [[CS 뚜껑 열기 01-8] CPU는 왜 뜨거워질까?](https://dongseodong.tistory.com/142)
+- [[CS 뚜껑 열기 01-7] 전기로 전기를 제어하는 방법](https://dongseodong.tistory.com/141)
+- [[CS 뚜껑 열기 01-6] 컴퓨터는 어떻게 내부의 시간을 만들어 낼까?](https://dongseodong.tistory.com/140)
+- [[CS 뚜껑 열기 01-4] 전기 회로는 어떻게 과거를 기억할까?](https://dongseodong.tistory.com/139)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
