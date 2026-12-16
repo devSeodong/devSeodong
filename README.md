@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 AI 트렌드 &lpar;2026.12.16&rpar; - 스카이다이브 공개 이틀 만에 별 1만 2천 개, 데스크톱 제어 에이전트가 몰려왔습니다](https://dongseodong.tistory.com/144)
 - [[CS 뚜껑 열기 01-9] CPU는 어떻게 반복문을 실행할까?](https://dongseodong.tistory.com/143)
 - [[CS 뚜껑 열기 01-8] CPU는 왜 뜨거워질까?](https://dongseodong.tistory.com/142)
 - [[CS 뚜껑 열기 01-7] 전기로 전기를 제어하는 방법](https://dongseodong.tistory.com/141)
 - [[CS 뚜껑 열기 01-6] 컴퓨터는 어떻게 내부의 시간을 만들어 낼까?](https://dongseodong.tistory.com/140)
-- [[CS 뚜껑 열기 01-4] 전기 회로는 어떻게 과거를 기억할까?](https://dongseodong.tistory.com/139)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
