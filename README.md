@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 AI 트렌드 &lpar;2026.12.19&rpar; - 데스크톱 에이전트가 권한 경계를 README 맨 앞에 쓰기 시작했습니다](https://dongseodong.tistory.com/150)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.18&rpar; - 실제 악용 중인 드루팔 JSON:API 취약점과 PHP 크리티컬 보안 릴리스 15건](https://dongseodong.tistory.com/149)
 - [추천 알고리즘 비교 - 유튜브 뮤직&amp;middot;구글 검색&amp;middot;인스타그램은 무엇이 다를까 &lpar;2026&rpar;](https://dongseodong.tistory.com/148)
 - [유튜브 뮤직 추천 알고리즘 - 3억 곡에서 내 취향을 찾는 원리 &lpar;2026&rpar;](https://dongseodong.tistory.com/147)
 - [오늘의 AI 이슈 &lpar;2026.12.17&rpar; - G20 정상의 &amp;quot;6개월 안&amp;quot; 경고와 오픈소스의 AI 기여 금지](https://dongseodong.tistory.com/146)
-- [6편 실사용: 직접 써 보며 다시 짠 지원서 자동 입력 &lpar;Chrome 확장, LLM&rpar;](https://dongseodong.tistory.com/145)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
