@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [AI 입문 | Vision AI 뚜껑 열기 ④ - AI는 어떻게 사진과 단어가 같은 의미라는 것을 알까?](https://dongseodong.tistory.com/152)
-- [AI 입문 | LLM 뚜껑 열기 ⑦ - AI에게 책 한 권을 읽히면 새로운 지식을 얻을까?](https://dongseodong.tistory.com/151)
-- [오늘의 AI 트렌드 &lpar;2026.12.19&rpar; - 데스크톱 에이전트가 권한 경계를 README 맨 앞에 쓰기 시작했습니다](https://dongseodong.tistory.com/150)
-- [오늘의 CS/개발 이슈 &lpar;2026.12.18&rpar; - 실제 악용 중인 드루팔 JSON:API 취약점과 PHP 크리티컬 보안 릴리스 15건](https://dongseodong.tistory.com/149)
-- [추천 알고리즘 비교 - 유튜브 뮤직&amp;middot;구글 검색&amp;middot;인스타그램은 무엇이 다를까 &lpar;2026&rpar;](https://dongseodong.tistory.com/148)
+- [4편 개발: 한국어 임베딩 모델을 로컬에서 돌리고 고르기 &lpar;sentence-transformers, pgvector&rpar;](https://dongseodong.tistory.com/157)
+- [3편 개발: 승인한 교정만 원본에 반영하기 &lpar;python-docx, PyMuPDF&rpar;](https://dongseodong.tistory.com/156)
+- [2편 설계: 문서를 File, Version, Section, Chunk로 나눈 이유 &lpar;PostgreSQL, pgvector&rpar;](https://dongseodong.tistory.com/155)
+- [1편 기획: 오탈자 검사기 하나에서 문서 AI 플랫폼으로 &lpar;FastAPI, Next.js&rpar;](https://dongseodong.tistory.com/154)
+- [오늘의 AI 이슈 &lpar;2026.12.21&rpar; - AI로 AI를 만드는 일에 경계선이 그어졌습니다](https://dongseodong.tistory.com/153)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
