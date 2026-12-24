@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? &lpar;EIM1 보고서 정리&rpar;](https://dongseodong.tistory.com/164)
+- [오늘의 AI 트렌드 &lpar;2026.12.23&rpar; - 증명 가능한 언어 Rattle과 특정 회사를 제외한 라이선스](https://dongseodong.tistory.com/163)
 - [카프카&lpar;Kafka&rpar;란? RabbitMQ&amp;middot;Redis와 직접 비교 | 분산 시스템 해부하기 0편](https://dongseodong.tistory.com/162)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.22&rpar; - Node.js 26 JSON.parse 크리티컬 취약점과 버추얼박스 유지보수 공백](https://dongseodong.tistory.com/161)
 - [AI 입문 | LLM 뚜껑 열기 ⑧ - 말만 하던 AI는 어떻게 행동하게 됐을까?](https://dongseodong.tistory.com/160)
-- [AI 입문 | AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다 &lpar;Dots, Skydive, Duet, Muse 등 7종 비교&rpar;](https://dongseodong.tistory.com/159)
-- [AI 모델 성능 지표 정리 - 정확도 90%인데 쓸모없는 모델이 있습니다](https://dongseodong.tistory.com/158)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
