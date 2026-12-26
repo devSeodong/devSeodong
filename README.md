@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 CS/개발 이슈 &lpar;2026.12.26&rpar; - AI 스킬 9,100여 개가 가짜였던 사건, 에이전트가 대신 실행하는 구조](https://dongseodong.tistory.com/170)
+- [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169)
 - [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 &lpar;OpenAI EIM1 후속 보고서&rpar;](https://dongseodong.tistory.com/168)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.25&rpar; - 모든 주요 브라우저가 지원하는 WebTransport, 그리고 연말 EOL 점검](https://dongseodong.tistory.com/167)
 - [오늘의 AI 이슈 &lpar;2026.12.24&rpar; - 미스트랄 Discovery와 &amp;quot;학습에 쓰지 않는다&amp;quot;는 문장의 범위](https://dongseodong.tistory.com/166)
-- [[CS 뚜껑 열기 02] 컴퓨터는 숫자 65와 문자 A를 어떻게 구별할까?](https://dongseodong.tistory.com/165)
-- [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? &lpar;EIM1 보고서 정리&rpar;](https://dongseodong.tistory.com/164)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
