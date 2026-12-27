@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 심화 | AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까?](https://dongseodong.tistory.com/173)
+- [마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다 &lpar;Claude Code&rpar;](https://dongseodong.tistory.com/172)
 - [오늘의 AI 트렌드 &lpar;2026.12.26&rpar; - 에이전트가 쓰는 도구를 직접 다시 만드는 저장소들](https://dongseodong.tistory.com/171)
 - [오늘의 CS/개발 이슈 &lpar;2026.12.26&rpar; - AI 스킬 9,100여 개가 가짜였던 사건, 에이전트가 대신 실행하는 구조](https://dongseodong.tistory.com/170)
 - [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169)
-- [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 &lpar;OpenAI EIM1 후속 보고서&rpar;](https://dongseodong.tistory.com/168)
-- [오늘의 CS/개발 이슈 &lpar;2026.12.25&rpar; - 모든 주요 브라우저가 지원하는 WebTransport, 그리고 연말 EOL 점검](https://dongseodong.tistory.com/167)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
