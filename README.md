@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 실험실 ① - 밑바닥부터 만들어보는 나만의 이미지 AI](https://dongseodong.tistory.com/176)
+- [AI 입문 | 생성형 AI 뚜껑 열기 ① - AI는 그림을 그리기 위해 먼저 그림을 망가뜨린다](https://dongseodong.tistory.com/175)
+- [[쿠버네티스 뚜껑 열기 01] 서버 한 대에 프로그램 여러 개를 실행하면 안 될까?](https://dongseodong.tistory.com/174)
 - [AI 심화 | AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까?](https://dongseodong.tistory.com/173)
 - [마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다 &lpar;Claude Code&rpar;](https://dongseodong.tistory.com/172)
-- [오늘의 AI 트렌드 &lpar;2026.12.26&rpar; - 에이전트가 쓰는 도구를 직접 다시 만드는 저장소들](https://dongseodong.tistory.com/171)
-- [오늘의 CS/개발 이슈 &lpar;2026.12.26&rpar; - AI 스킬 9,100여 개가 가짜였던 사건, 에이전트가 대신 실행하는 구조](https://dongseodong.tistory.com/170)
-- [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
