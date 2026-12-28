@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [10만 원 송금과 10만 원 주문은 무엇이 다를까? | 산업별 IT 해부하기 0편](https://dongseodong.tistory.com/178)
+- [AI는 내 욕구를 맞힐까, 만들까? - 광고가 없어도 샀을 사람 찾기](https://dongseodong.tistory.com/177)
 - [AI 실험실 ① - 밑바닥부터 만들어보는 나만의 이미지 AI](https://dongseodong.tistory.com/176)
 - [AI 입문 | 생성형 AI 뚜껑 열기 ① - AI는 그림을 그리기 위해 먼저 그림을 망가뜨린다](https://dongseodong.tistory.com/175)
 - [[쿠버네티스 뚜껑 열기 01] 서버 한 대에 프로그램 여러 개를 실행하면 안 될까?](https://dongseodong.tistory.com/174)
-- [AI 심화 | AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까?](https://dongseodong.tistory.com/173)
-- [마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다 &lpar;Claude Code&rpar;](https://dongseodong.tistory.com/172)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
