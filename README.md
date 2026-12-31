@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 AI 트렌드 &lpar;2026.12.30&rpar; - 가상머신 없이 다른 OS의 앱을 실행하는 저장소들](https://dongseodong.tistory.com/189)
 - [LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리](https://dongseodong.tistory.com/188)
 - [Looped Transformer 원리 - 같은 층을 세 번 돌리면 AI가 더 똑똑해질까? &lpar;Inkling 2 Mini, GLM-5.4&rpar;](https://dongseodong.tistory.com/187)
 - [AI 입문 | LLM 뚜껑 열기 ⑩ - 여러 AI에게 시키면 더 잘할까?](https://dongseodong.tistory.com/186)
 - [AI 입문 | LLM 뚜껑 열기 ⑨ - AI는 어떻게 스스로 계획하고 수행할까?](https://dongseodong.tistory.com/185)
-- [오늘의 CS/개발 이슈 &lpar;2026.12.29&rpar; - Claude Desktop 기기 검사 코드 제거, 26&amp;middot;153&amp;middot;136이라는 세 숫자](https://dongseodong.tistory.com/184)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
