@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [오늘의 AI 트렌드 &lpar;2027.01.02&rpar; - 3주 만에 앱이 쏟아진 새 언어 Blood](https://dongseodong.tistory.com/199)
+- [오늘의 CS/개발 이슈 &lpar;2027.01.01&rpar; - 작업 스케줄러 안에서 SET ROLE이 막힌 이유, pg_dbms_job 2.2](https://dongseodong.tistory.com/195)
 - [[CS 심화 A01] 컴퓨터는 자신이 느려졌다는 사실을 어떻게 알까?](https://dongseodong.tistory.com/194)
 - [7편 실전: 맞춤법 검사 AI를 측정하며 고친 기록 &lpar;GPT 추론 강도, 평가 세트&rpar;](https://dongseodong.tistory.com/193)
 - [6편 개발: 문서를 고르게 덮는 AI 퀴즈 출제와 채점 &lpar;출제 배치, 임베딩 유사도&rpar;](https://dongseodong.tistory.com/192)
-- [5편 개발: 근거를 보여 주는 RAG 챗봇 &lpar;pgvector, PostgreSQL FTS, RRF&rpar;](https://dongseodong.tistory.com/191)
-- [오늘의 AI 이슈 &lpar;2026.12.31&rpar; - 코딩 에이전트는 &amp;quot;모르는 것&amp;quot;을 안다고 말합니다](https://dongseodong.tistory.com/190)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
