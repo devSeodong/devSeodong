@@ -117,11 +117,11 @@
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [[CS 심화 A01] 컴퓨터는 자신이 느려졌다는 사실을 어떻게 알까?](https://dongseodong.tistory.com/194)
+- [7편 실전: 맞춤법 검사 AI를 측정하며 고친 기록 &lpar;GPT 추론 강도, 평가 세트&rpar;](https://dongseodong.tistory.com/193)
+- [6편 개발: 문서를 고르게 덮는 AI 퀴즈 출제와 채점 &lpar;출제 배치, 임베딩 유사도&rpar;](https://dongseodong.tistory.com/192)
 - [5편 개발: 근거를 보여 주는 RAG 챗봇 &lpar;pgvector, PostgreSQL FTS, RRF&rpar;](https://dongseodong.tistory.com/191)
 - [오늘의 AI 이슈 &lpar;2026.12.31&rpar; - 코딩 에이전트는 &amp;quot;모르는 것&amp;quot;을 안다고 말합니다](https://dongseodong.tistory.com/190)
-- [오늘의 AI 트렌드 &lpar;2026.12.30&rpar; - 가상머신 없이 다른 OS의 앱을 실행하는 저장소들](https://dongseodong.tistory.com/189)
-- [LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리](https://dongseodong.tistory.com/188)
-- [Looped Transformer 원리 - 같은 층을 세 번 돌리면 AI가 더 똑똑해질까? &lpar;Inkling 2 Mini, GLM-5.4&rpar;](https://dongseodong.tistory.com/187)
 <!-- BLOG-POST-LIST:END -->
 
 📚 더 보기: [dongseodong.tistory.com](https://dongseodong.tistory.com/)
